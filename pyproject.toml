@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillsegura"
+version = "0.1.0"
+description = "Audita una skill de agente antes de instalarla: patrones riesgosos con evidencia y semaforo de riesgo. Skill + CLI, sin nube ni claves."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Gaston" }]
+keywords = ["ai", "agents", "skills", "security", "audit", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+skillsegura = "skillsegura.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
